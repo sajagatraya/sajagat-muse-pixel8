@@ -1,0 +1,5 @@
+{"scenes":[
+  {"style":"arcade","seconds":4,"title":"NYALAKAN LAB","dialogue":["LEVEL 1: MULAI."],"pose":"idle","bpm":112},
+  {"style":"arcade","seconds":4,"title":"TAMBAH SKOR","dialogue":["LEVEL 2: UJI COBA."],"pose":"run","cue":"bell","bpm":128},
+  {"style":"arcade","seconds":4,"title":"MISI TUNTAS","dialogue":["LEVEL 3: SELESAI!"],"pose":"cheer","cue":"clear","bpm":144}
+]}

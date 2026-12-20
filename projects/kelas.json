@@ -1,0 +1,5 @@
+{"scenes":[
+  {"style":"classroom","seconds":4,"title":"LAB SELESAI","dialogue":["SATU TES TERAKHIR.","SUDAH SIAP?"],"pose":"talk"},
+  {"style":"classroom","seconds":4,"title":"BEL BERBUNYI","dialogue":["DATA TERSIMPAN!","AYO KE PAMERAN."],"pose":"cheer","cue":"bell"},
+  {"style":"classroom","seconds":4,"title":"PAMERAN PIXEL","dialogue":["SAMPAI JUMPA!"],"pose":"run","cue":"clear"}
+]}

@@ -1,0 +1,12 @@
+{
+  "scenes": [
+    {"style":"classroom","seconds":6,"title":"PIXEL HILANG","pose":"talk","dialogue":["LAYAR PERTAMA KOSONG.","KITA CARI SEBABNYA."]},
+    {"style":"classroom","seconds":8,"title":"BUAT GRID","pose":"talk","dialogue":["SATU KOTAK, SATU WARNA.","BENTUK DULU."],"bpm":105},
+    {"style":"arcade","seconds":8,"title":"PILIH PALET","pose":"idle","dialogue":["WARNA GELAP BUAT BAYANG.","WARNA TERANG UNTUK AKSEN."],"bpm":105},
+    {"style":"classroom","seconds":8,"title":"GANTI POSE","pose":"run","dialogue":["SIAP, LANGKAH, BERHENTI.","DUA POSE PUN TERBACA."],"bpm":120},
+    {"style":"arcade","seconds":8,"title":"BUNYIKAN CUE","pose":"talk","cue":"bell","dialogue":["SATUKAN TOMBOL DAN BUNYI.","TEKAN PAS ADA GERAK."],"bpm":120},
+    {"style":"arcade","seconds":8,"title":"UJI DI LAYAR","pose":"idle","dialogue":["CEK DIALOG DAN BENTUK.","LIHAT DI UKURAN PONSEL."],"bpm":122},
+    {"style":"classroom","seconds":8,"title":"LAB MENYALA","pose":"cheer","cue":"clear","dialogue":["PIXEL SUDAH KEMBALI.","KITA BISA MULAI PAMERAN."],"bpm":128},
+    {"style":"arcade","seconds":6,"title":"MISI TUNTAS","pose":"cheer","cue":"clear","dialogue":["SUDAH PUNYA CERITAMU?","GAMBAR SATU POSE LAGI."],"bpm":135}
+  ]
+}
